@@ -1,1826 +1,1826 @@
 {
   "locations": [
     {
-      "name": "Frauenkappelen",
-      "lat": 46.9543,
-      "lon": 7.3384,
+      "name": "Meiringen",
+      "lat": 46.7271,
+      "lon": 8.1872,
       "alt": 600,
       "hourly": [
         {
           "hour": 0,
-          "temperature": -0.8,
-          "weatherCode": 56,
-          "windSpeed": 5.9
+          "temperature": -0.7,
+          "weatherCode": 45,
+          "windSpeed": 1.1
         },
         {
           "hour": 1,
-          "temperature": -1,
-          "weatherCode": 56,
-          "windSpeed": 5.5
+          "temperature": -0.2,
+          "weatherCode": 0,
+          "windSpeed": 4.1
         },
         {
           "hour": 2,
           "temperature": -1,
-          "weatherCode": 77,
-          "windSpeed": 5.7
+          "weatherCode": 0,
+          "windSpeed": 1.3
         },
         {
           "hour": 3,
-          "temperature": -1.2,
-          "weatherCode": 45,
-          "windSpeed": 4.1
+          "temperature": -0.2,
+          "weatherCode": 0,
+          "windSpeed": 2.1
         },
         {
           "hour": 4,
-          "temperature": -1.3,
-          "weatherCode": 77,
-          "windSpeed": 4.2
+          "temperature": -0.5,
+          "weatherCode": 0,
+          "windSpeed": 1.8
         },
         {
           "hour": 5,
-          "temperature": -1.3,
-          "weatherCode": 77,
-          "windSpeed": 4
+          "temperature": -0.8,
+          "weatherCode": 0,
+          "windSpeed": 1.1
         },
         {
           "hour": 6,
+          "temperature": -0.8,
+          "weatherCode": 0,
+          "windSpeed": 0.7
+        },
+        {
+          "hour": 7,
+          "temperature": -0.5,
+          "weatherCode": 0,
+          "windSpeed": 0.8
+        },
+        {
+          "hour": 8,
+          "temperature": -0.5,
+          "weatherCode": 0,
+          "windSpeed": 0.8
+        },
+        {
+          "hour": 9,
+          "temperature": 0.2,
+          "weatherCode": 0,
+          "windSpeed": 1.1
+        },
+        {
+          "hour": 10,
+          "temperature": 2.6,
+          "weatherCode": 0,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 11,
+          "temperature": 4.2,
+          "weatherCode": 2,
+          "windSpeed": 1
+        },
+        {
+          "hour": 12,
+          "temperature": 5.3,
+          "weatherCode": 0,
+          "windSpeed": 1.3
+        },
+        {
+          "hour": 13,
+          "temperature": 6,
+          "weatherCode": 0,
+          "windSpeed": 2.6
+        },
+        {
+          "hour": 14,
+          "temperature": 6.2,
+          "weatherCode": 0,
+          "windSpeed": 1.3
+        },
+        {
+          "hour": 15,
+          "temperature": 5.7,
+          "weatherCode": 1,
+          "windSpeed": 1
+        },
+        {
+          "hour": 16,
+          "temperature": 4.4,
+          "weatherCode": 2,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 17,
+          "temperature": 1.2,
+          "weatherCode": 0,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 18,
+          "temperature": 1,
+          "weatherCode": 0,
+          "windSpeed": 1.5
+        },
+        {
+          "hour": 19,
+          "temperature": 0.9,
+          "weatherCode": 0,
+          "windSpeed": 2.7
+        },
+        {
+          "hour": 20,
+          "temperature": 1.4,
+          "weatherCode": 1,
+          "windSpeed": 5.5
+        },
+        {
+          "hour": 21,
+          "temperature": 1.8,
+          "weatherCode": 0,
+          "windSpeed": 2.2
+        },
+        {
+          "hour": 22,
+          "temperature": 2.3,
+          "weatherCode": 0,
+          "windSpeed": 4.3
+        },
+        {
+          "hour": 23,
+          "temperature": 2.1,
+          "weatherCode": 0,
+          "windSpeed": 4.3
+        }
+      ]
+    },
+    {
+      "name": "Oberdürnten",
+      "lat": 47.2794,
+      "lon": 8.8616,
+      "alt": 572,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": -1.3,
+          "weatherCode": 45,
+          "windSpeed": 2
+        },
+        {
+          "hour": 1,
+          "temperature": -1.3,
+          "weatherCode": 45,
+          "windSpeed": 4.8
+        },
+        {
+          "hour": 2,
+          "temperature": -1.3,
+          "weatherCode": 45,
+          "windSpeed": 2.5
+        },
+        {
+          "hour": 3,
+          "temperature": -1.4,
+          "weatherCode": 45,
+          "windSpeed": 3.4
+        },
+        {
+          "hour": 4,
           "temperature": -1.4,
           "weatherCode": 77,
-          "windSpeed": 5
+          "windSpeed": 3.3
+        },
+        {
+          "hour": 5,
+          "temperature": -1.4,
+          "weatherCode": 77,
+          "windSpeed": 4.4
+        },
+        {
+          "hour": 6,
+          "temperature": -1.5,
+          "weatherCode": 77,
+          "windSpeed": 2.2
         },
         {
           "hour": 7,
           "temperature": -1.5,
-          "weatherCode": 77,
+          "weatherCode": 45,
+          "windSpeed": 1.1
+        },
+        {
+          "hour": 8,
+          "temperature": -1.5,
+          "weatherCode": 45,
+          "windSpeed": 3.1
+        },
+        {
+          "hour": 9,
+          "temperature": -1.4,
+          "weatherCode": 45,
+          "windSpeed": 1.9
+        },
+        {
+          "hour": 10,
+          "temperature": -1.3,
+          "weatherCode": 45,
+          "windSpeed": 1.4
+        },
+        {
+          "hour": 11,
+          "temperature": -1.3,
+          "weatherCode": 45,
+          "windSpeed": 5
+        },
+        {
+          "hour": 12,
+          "temperature": -1.1,
+          "weatherCode": 3,
+          "windSpeed": 4.7
+        },
+        {
+          "hour": 13,
+          "temperature": -0.8,
+          "weatherCode": 3,
+          "windSpeed": 4
+        },
+        {
+          "hour": 14,
+          "temperature": -0.6,
+          "weatherCode": 3,
+          "windSpeed": 1.4
+        },
+        {
+          "hour": 15,
+          "temperature": -0.6,
+          "weatherCode": 3,
+          "windSpeed": 4.8
+        },
+        {
+          "hour": 16,
+          "temperature": -0.5,
+          "weatherCode": 3,
+          "windSpeed": 7.4
+        },
+        {
+          "hour": 17,
+          "temperature": -0.9,
+          "weatherCode": 3,
+          "windSpeed": 3.3
+        },
+        {
+          "hour": 18,
+          "temperature": -1,
+          "weatherCode": 45,
+          "windSpeed": 0.7
+        },
+        {
+          "hour": 19,
+          "temperature": -1.1,
+          "weatherCode": 45,
+          "windSpeed": 3.1
+        },
+        {
+          "hour": 20,
+          "temperature": -1.2,
+          "weatherCode": 45,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 21,
+          "temperature": -1.2,
+          "weatherCode": 45,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 22,
+          "temperature": -1.3,
+          "weatherCode": 45,
+          "windSpeed": 2.8
+        },
+        {
+          "hour": 23,
+          "temperature": -1.3,
+          "weatherCode": 2,
+          "windSpeed": 3.4
+        }
+      ]
+    },
+    {
+      "name": "Waltenschwil",
+      "lat": 47.3334,
+      "lon": 8.2979,
+      "alt": 425,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": -1,
+          "weatherCode": 3,
+          "windSpeed": 4.3
+        },
+        {
+          "hour": 1,
+          "temperature": -1.1,
+          "weatherCode": 3,
+          "windSpeed": 4.5
+        },
+        {
+          "hour": 2,
+          "temperature": -1.2,
+          "weatherCode": 3,
+          "windSpeed": 2.6
+        },
+        {
+          "hour": 3,
+          "temperature": -1.3,
+          "weatherCode": 3,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 4,
+          "temperature": -1.3,
+          "weatherCode": 3,
+          "windSpeed": 4.9
+        },
+        {
+          "hour": 5,
+          "temperature": -1.4,
+          "weatherCode": 3,
+          "windSpeed": 4.5
+        },
+        {
+          "hour": 6,
+          "temperature": -1.4,
+          "weatherCode": 3,
+          "windSpeed": 4.7
+        },
+        {
+          "hour": 7,
+          "temperature": -1.4,
+          "weatherCode": 3,
           "windSpeed": 5.4
         },
         {
           "hour": 8,
-          "temperature": -1.7,
-          "weatherCode": 77,
-          "windSpeed": 4.3
+          "temperature": -1.5,
+          "weatherCode": 3,
+          "windSpeed": 5.5
         },
         {
           "hour": 9,
           "temperature": -1.6,
-          "weatherCode": 45,
-          "windSpeed": 4
+          "weatherCode": 3,
+          "windSpeed": 6.1
         },
         {
           "hour": 10,
-          "temperature": -1.5,
-          "weatherCode": 77,
+          "temperature": -1.3,
+          "weatherCode": 3,
           "windSpeed": 4.5
         },
         {
           "hour": 11,
-          "temperature": -1.2,
-          "weatherCode": 45,
-          "windSpeed": 4.2
+          "temperature": -0.8,
+          "weatherCode": 3,
+          "windSpeed": 3.6
         },
         {
           "hour": 12,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 5.4
+          "temperature": -0.4,
+          "weatherCode": 3,
+          "windSpeed": 4.1
         },
         {
           "hour": 13,
-          "temperature": -0.3,
+          "temperature": -0.1,
           "weatherCode": 3,
-          "windSpeed": 6.2
+          "windSpeed": 5.4
         },
         {
           "hour": 14,
-          "temperature": 0.1,
+          "temperature": 0.5,
           "weatherCode": 3,
-          "windSpeed": 5.2
+          "windSpeed": 4.5
         },
         {
           "hour": 15,
-          "temperature": 0.2,
+          "temperature": 0.5,
           "weatherCode": 3,
-          "windSpeed": 8
+          "windSpeed": 3.6
         },
         {
           "hour": 16,
-          "temperature": 0,
-          "weatherCode": 45,
-          "windSpeed": 7.7
+          "temperature": 0.3,
+          "weatherCode": 3,
+          "windSpeed": 4.3
         },
         {
           "hour": 17,
-          "temperature": -0.1,
+          "temperature": -0.2,
           "weatherCode": 3,
-          "windSpeed": 8.2
+          "windSpeed": 3.6
         },
         {
           "hour": 18,
-          "temperature": -0.1,
+          "temperature": -0.6,
           "weatherCode": 3,
-          "windSpeed": 7.4
+          "windSpeed": 2.6
         },
         {
           "hour": 19,
-          "temperature": -0.4,
+          "temperature": -0.6,
           "weatherCode": 3,
-          "windSpeed": 7.4
+          "windSpeed": 1.3
         },
         {
           "hour": 20,
-          "temperature": -0.6,
-          "weatherCode": 45,
-          "windSpeed": 7.4
+          "temperature": -0.8,
+          "weatherCode": 2,
+          "windSpeed": 1.8
         },
         {
           "hour": 21,
-          "temperature": -0.7,
-          "weatherCode": 45,
-          "windSpeed": 6.9
+          "temperature": -1.1,
+          "weatherCode": 2,
+          "windSpeed": 3.3
         },
         {
           "hour": 22,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 5.9
+          "temperature": -1.3,
+          "weatherCode": 2,
+          "windSpeed": 1.8
         },
         {
           "hour": 23,
-          "temperature": -1,
+          "temperature": -1.4,
           "weatherCode": 45,
-          "windSpeed": 6.4
+          "windSpeed": 2.9
         }
       ]
     },
     {
-      "name": "Reiden",
-      "lat": 47.2472,
-      "lon": 7.9714,
-      "alt": 459,
+      "name": "Sankt Antoni",
+      "lat": 46.8221,
+      "lon": 7.2609,
+      "alt": 718,
       "hourly": [
         {
           "hour": 0,
-          "temperature": -0.8,
+          "temperature": -1.9,
+          "weatherCode": 77,
+          "windSpeed": 4.2
+        },
+        {
+          "hour": 1,
+          "temperature": -2,
+          "weatherCode": 77,
+          "windSpeed": 3.9
+        },
+        {
+          "hour": 2,
+          "temperature": -1.9,
+          "weatherCode": 77,
+          "windSpeed": 2.6
+        },
+        {
+          "hour": 3,
+          "temperature": -2.1,
+          "weatherCode": 77,
+          "windSpeed": 3.3
+        },
+        {
+          "hour": 4,
+          "temperature": -2.3,
+          "weatherCode": 77,
+          "windSpeed": 1.3
+        },
+        {
+          "hour": 5,
+          "temperature": -2.2,
+          "weatherCode": 77,
+          "windSpeed": 2.3
+        },
+        {
+          "hour": 6,
+          "temperature": -2.2,
+          "weatherCode": 77,
+          "windSpeed": 4.3
+        },
+        {
+          "hour": 7,
+          "temperature": -2.1,
+          "weatherCode": 77,
+          "windSpeed": 5.9
+        },
+        {
+          "hour": 8,
+          "temperature": -2.3,
+          "weatherCode": 48,
+          "windSpeed": 7.1
+        },
+        {
+          "hour": 9,
+          "temperature": -2.4,
+          "weatherCode": 48,
+          "windSpeed": 8.4
+        },
+        {
+          "hour": 10,
+          "temperature": -2.5,
+          "weatherCode": 48,
+          "windSpeed": 6.9
+        },
+        {
+          "hour": 11,
+          "temperature": -2.3,
+          "weatherCode": 48,
+          "windSpeed": 6.1
+        },
+        {
+          "hour": 12,
+          "temperature": -2.1,
+          "weatherCode": 45,
+          "windSpeed": 4.9
+        },
+        {
+          "hour": 13,
+          "temperature": -1.6,
           "weatherCode": 48,
           "windSpeed": 5.4
         },
         {
+          "hour": 14,
+          "temperature": -1.2,
+          "weatherCode": 48,
+          "windSpeed": 6.1
+        },
+        {
+          "hour": 15,
+          "temperature": -1.2,
+          "weatherCode": 45,
+          "windSpeed": 4.9
+        },
+        {
+          "hour": 16,
+          "temperature": -1.4,
+          "weatherCode": 45,
+          "windSpeed": 4.4
+        },
+        {
+          "hour": 17,
+          "temperature": -1.5,
+          "weatherCode": 45,
+          "windSpeed": 4.6
+        },
+        {
+          "hour": 18,
+          "temperature": -1.5,
+          "weatherCode": 45,
+          "windSpeed": 4.4
+        },
+        {
+          "hour": 19,
+          "temperature": -1.6,
+          "weatherCode": 45,
+          "windSpeed": 2.3
+        },
+        {
+          "hour": 20,
+          "temperature": -1.7,
+          "weatherCode": 45,
+          "windSpeed": 3.4
+        },
+        {
+          "hour": 21,
+          "temperature": -1.9,
+          "weatherCode": 45,
+          "windSpeed": 3.8
+        },
+        {
+          "hour": 22,
+          "temperature": -2.1,
+          "weatherCode": 45,
+          "windSpeed": 2.6
+        },
+        {
+          "hour": 23,
+          "temperature": -2.5,
+          "weatherCode": 77,
+          "windSpeed": 2.5
+        }
+      ]
+    },
+    {
+      "name": "Oberwil",
+      "lat": 47.5141,
+      "lon": 7.5579,
+      "alt": 301,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": -0.5,
+          "weatherCode": 2,
+          "windSpeed": 4.8
+        },
+        {
           "hour": 1,
-          "temperature": -0.9,
-          "weatherCode": 3,
-          "windSpeed": 6
+          "temperature": -0.7,
+          "weatherCode": 2,
+          "windSpeed": 4.9
         },
         {
           "hour": 2,
           "temperature": -0.9,
-          "weatherCode": 3,
-          "windSpeed": 4.1
-        },
-        {
-          "hour": 3,
-          "temperature": -1,
-          "weatherCode": 45,
-          "windSpeed": 4.6
-        },
-        {
-          "hour": 4,
-          "temperature": -1.1,
-          "weatherCode": 45,
-          "windSpeed": 4.4
-        },
-        {
-          "hour": 5,
-          "temperature": -1.3,
-          "weatherCode": 3,
-          "windSpeed": 4.6
-        },
-        {
-          "hour": 6,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 4.6
-        },
-        {
-          "hour": 7,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 4.1
-        },
-        {
-          "hour": 8,
-          "temperature": -1.6,
-          "weatherCode": 3,
+          "weatherCode": 2,
           "windSpeed": 4.8
         },
         {
-          "hour": 9,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 5.1
+          "hour": 3,
+          "temperature": -0.9,
+          "weatherCode": 2,
+          "windSpeed": 4.2
         },
         {
-          "hour": 10,
-          "temperature": -1.2,
-          "weatherCode": 3,
-          "windSpeed": 6.4
-        },
-        {
-          "hour": 11,
+          "hour": 4,
           "temperature": -0.9,
           "weatherCode": 3,
-          "windSpeed": 5.1
+          "windSpeed": 4
         },
         {
-          "hour": 12,
-          "temperature": -0.3,
+          "hour": 5,
+          "temperature": -0.9,
           "weatherCode": 3,
-          "windSpeed": 4.4
+          "windSpeed": 3.5
         },
         {
-          "hour": 13,
-          "temperature": 0.3,
+          "hour": 6,
+          "temperature": -0.8,
           "weatherCode": 3,
-          "windSpeed": 3.2
+          "windSpeed": 4.1
         },
         {
-          "hour": 14,
-          "temperature": 0.7,
+          "hour": 7,
+          "temperature": -0.5,
           "weatherCode": 3,
-          "windSpeed": 4.7
+          "windSpeed": 4.3
         },
         {
-          "hour": 15,
-          "temperature": 0.7,
-          "weatherCode": 3,
-          "windSpeed": 5.6
-        },
-        {
-          "hour": 16,
-          "temperature": 0.5,
-          "weatherCode": 3,
-          "windSpeed": 5.4
-        },
-        {
-          "hour": 17,
-          "temperature": 0.1,
-          "weatherCode": 3,
-          "windSpeed": 5.3
-        },
-        {
-          "hour": 18,
-          "temperature": -0.1,
-          "weatherCode": 3,
-          "windSpeed": 4.9
-        },
-        {
-          "hour": 19,
-          "temperature": -0.3,
-          "weatherCode": 3,
-          "windSpeed": 5.6
-        },
-        {
-          "hour": 20,
+          "hour": 8,
           "temperature": -0.6,
-          "weatherCode": 3,
-          "windSpeed": 6
-        },
-        {
-          "hour": 21,
-          "temperature": -0.7,
           "weatherCode": 3,
           "windSpeed": 6.3
         },
         {
-          "hour": 22,
-          "temperature": -0.9,
-          "weatherCode": 3,
-          "windSpeed": 6.1
-        },
-        {
-          "hour": 23,
-          "temperature": -1.1,
-          "weatherCode": 3,
-          "windSpeed": 6.6
-        }
-      ]
-    },
-    {
-      "name": "Palézieux",
-      "lat": 46.5419,
-      "lon": 6.8399,
-      "alt": 677,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": -0.7,
-          "weatherCode": 45,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 1,
-          "temperature": -0.7,
-          "weatherCode": 45,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 2,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 6.1
-        },
-        {
-          "hour": 3,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 4,
-          "temperature": -0.9,
-          "weatherCode": 45,
-          "windSpeed": 5.4
-        },
-        {
-          "hour": 5,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 5.1
-        },
-        {
-          "hour": 6,
-          "temperature": -0.9,
-          "weatherCode": 45,
-          "windSpeed": 5.4
-        },
-        {
-          "hour": 7,
-          "temperature": -1.1,
-          "weatherCode": 45,
-          "windSpeed": 6.2
-        },
-        {
-          "hour": 8,
-          "temperature": -1.1,
-          "weatherCode": 48,
-          "windSpeed": 6.2
-        },
-        {
           "hour": 9,
-          "temperature": -1.2,
-          "weatherCode": 48,
-          "windSpeed": 5.8
+          "temperature": -0.5,
+          "weatherCode": 3,
+          "windSpeed": 7
         },
         {
           "hour": 10,
-          "temperature": -0.9,
-          "weatherCode": 45,
-          "windSpeed": 5
+          "temperature": -0.2,
+          "weatherCode": 3,
+          "windSpeed": 6.5
         },
         {
           "hour": 11,
-          "temperature": -0.5,
-          "weatherCode": 45,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 12,
           "temperature": 0.3,
-          "weatherCode": 45,
-          "windSpeed": 6.6
-        },
-        {
-          "hour": 13,
-          "temperature": 0.6,
-          "weatherCode": 51,
-          "windSpeed": 7.3
-        },
-        {
-          "hour": 14,
-          "temperature": 0.7,
-          "weatherCode": 45,
-          "windSpeed": 5.2
-        },
-        {
-          "hour": 15,
-          "temperature": 0.6,
-          "weatherCode": 45,
-          "windSpeed": 4
-        },
-        {
-          "hour": 16,
-          "temperature": 0.7,
-          "weatherCode": 45,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 17,
-          "temperature": 0.4,
-          "weatherCode": 45,
-          "windSpeed": 5.9
-        },
-        {
-          "hour": 18,
-          "temperature": 0.2,
-          "weatherCode": 45,
-          "windSpeed": 5.7
-        },
-        {
-          "hour": 19,
-          "temperature": -0.4,
-          "weatherCode": 45,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 20,
-          "temperature": -0.6,
-          "weatherCode": 45,
-          "windSpeed": 5.5
-        },
-        {
-          "hour": 21,
-          "temperature": -0.7,
-          "weatherCode": 45,
-          "windSpeed": 5.4
-        },
-        {
-          "hour": 22,
-          "temperature": -0.6,
-          "weatherCode": 45,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 23,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 7.2
-        }
-      ]
-    },
-    {
-      "name": "Diemtigen",
-      "lat": 46.6493,
-      "lon": 7.5648,
-      "alt": 827,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": -1.4,
-          "weatherCode": 1,
-          "windSpeed": 2.8
-        },
-        {
-          "hour": 1,
-          "temperature": -3.1,
-          "weatherCode": 45,
-          "windSpeed": 3.4
-        },
-        {
-          "hour": 2,
-          "temperature": -2,
-          "weatherCode": 45,
-          "windSpeed": 1.5
-        },
-        {
-          "hour": 3,
-          "temperature": -1.6,
-          "weatherCode": 77,
-          "windSpeed": 2.5
-        },
-        {
-          "hour": 4,
-          "temperature": -3.1,
-          "weatherCode": 77,
-          "windSpeed": 2.3
-        },
-        {
-          "hour": 5,
-          "temperature": -3.3,
-          "weatherCode": 77,
-          "windSpeed": 0.8
-        },
-        {
-          "hour": 6,
-          "temperature": -3.6,
-          "weatherCode": 45,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 7,
-          "temperature": -4.4,
-          "weatherCode": 77,
-          "windSpeed": 1.9
-        },
-        {
-          "hour": 8,
-          "temperature": -4,
-          "weatherCode": 77,
-          "windSpeed": 1.5
-        },
-        {
-          "hour": 9,
-          "temperature": -3.4,
-          "weatherCode": 45,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 10,
-          "temperature": -3.4,
-          "weatherCode": 45,
-          "windSpeed": 1.4
-        },
-        {
-          "hour": 11,
-          "temperature": -2.7,
-          "weatherCode": 45,
-          "windSpeed": 1.8
+          "weatherCode": 2,
+          "windSpeed": 6.5
         },
         {
           "hour": 12,
-          "temperature": -1.8,
-          "weatherCode": 77,
-          "windSpeed": 1.1
-        },
-        {
-          "hour": 13,
-          "temperature": -1.2,
-          "weatherCode": 45,
-          "windSpeed": 0.7
-        },
-        {
-          "hour": 14,
-          "temperature": -1,
-          "weatherCode": 45,
-          "windSpeed": 0.8
-        },
-        {
-          "hour": 15,
-          "temperature": -1,
-          "weatherCode": 45,
-          "windSpeed": 2.9
-        },
-        {
-          "hour": 16,
-          "temperature": -1.6,
-          "weatherCode": 45,
-          "windSpeed": 0.7
-        },
-        {
-          "hour": 17,
-          "temperature": -2.3,
-          "weatherCode": 77,
-          "windSpeed": 3.4
-        },
-        {
-          "hour": 18,
-          "temperature": -2.3,
-          "weatherCode": 56,
-          "windSpeed": 1.9
-        },
-        {
-          "hour": 19,
-          "temperature": -2.6,
-          "weatherCode": 45,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 20,
-          "temperature": -3.2,
-          "weatherCode": 45,
-          "windSpeed": 0.7
-        },
-        {
-          "hour": 21,
-          "temperature": -3.2,
-          "weatherCode": 77,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 22,
-          "temperature": -3.6,
-          "weatherCode": 77,
-          "windSpeed": 1.1
-        },
-        {
-          "hour": 23,
-          "temperature": -3.9,
-          "weatherCode": 77,
-          "windSpeed": 1.3
-        }
-      ]
-    },
-    {
-      "name": "Merishausen",
-      "lat": 47.7601,
-      "lon": 8.6105,
-      "alt": 530,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": -3.2,
-          "weatherCode": 45,
-          "windSpeed": 4.9
-        },
-        {
-          "hour": 1,
-          "temperature": -3.4,
-          "weatherCode": 45,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 2,
-          "temperature": -3.5,
-          "weatherCode": 45,
-          "windSpeed": 3.5
-        },
-        {
-          "hour": 3,
-          "temperature": -3.6,
-          "weatherCode": 45,
-          "windSpeed": 3.2
-        },
-        {
-          "hour": 4,
-          "temperature": -3.4,
-          "weatherCode": 45,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 5,
-          "temperature": -3.4,
-          "weatherCode": 45,
-          "windSpeed": 3.8
-        },
-        {
-          "hour": 6,
-          "temperature": -3.4,
-          "weatherCode": 45,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 7,
-          "temperature": -3.5,
-          "weatherCode": 45,
-          "windSpeed": 4.1
-        },
-        {
-          "hour": 8,
-          "temperature": -3.7,
-          "weatherCode": 45,
-          "windSpeed": 4.9
-        },
-        {
-          "hour": 9,
-          "temperature": -3.6,
-          "weatherCode": 45,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 10,
-          "temperature": -3.1,
-          "weatherCode": 45,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 11,
-          "temperature": -2.5,
-          "weatherCode": 3,
-          "windSpeed": 4.8
-        },
-        {
-          "hour": 12,
-          "temperature": -1.8,
-          "weatherCode": 3,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 13,
-          "temperature": -1.2,
-          "weatherCode": 3,
-          "windSpeed": 4.1
-        },
-        {
-          "hour": 14,
-          "temperature": -0.6,
-          "weatherCode": 2,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 15,
-          "temperature": -0.6,
-          "weatherCode": 2,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 16,
-          "temperature": -1.1,
-          "weatherCode": 3,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 17,
-          "temperature": -1.8,
-          "weatherCode": 3,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 18,
-          "temperature": -2.3,
-          "weatherCode": 2,
-          "windSpeed": 4.9
-        },
-        {
-          "hour": 19,
-          "temperature": -2.4,
-          "weatherCode": 2,
-          "windSpeed": 6
-        },
-        {
-          "hour": 20,
-          "temperature": -2.7,
-          "weatherCode": 2,
-          "windSpeed": 6
-        },
-        {
-          "hour": 21,
-          "temperature": -3,
-          "weatherCode": 2,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 22,
-          "temperature": -3.1,
-          "weatherCode": 2,
-          "windSpeed": 6
-        },
-        {
-          "hour": 23,
-          "temperature": -3.2,
-          "weatherCode": 1,
-          "windSpeed": 5.5
-        }
-      ]
-    },
-    {
-      "name": "Saint-Martin",
-      "lat": 46.1727,
-      "lon": 7.4443,
-      "alt": 1430,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": 2.9,
-          "weatherCode": 0,
-          "windSpeed": 2.3
-        },
-        {
-          "hour": 1,
-          "temperature": 2.8,
-          "weatherCode": 0,
-          "windSpeed": 2.8
-        },
-        {
-          "hour": 2,
-          "temperature": 2.3,
-          "weatherCode": 0,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 3,
-          "temperature": 2.4,
-          "weatherCode": 0,
-          "windSpeed": 2.3
-        },
-        {
-          "hour": 4,
-          "temperature": 2.8,
-          "weatherCode": 0,
-          "windSpeed": 3.4
-        },
-        {
-          "hour": 5,
-          "temperature": 2.3,
-          "weatherCode": 0,
-          "windSpeed": 2.3
-        },
-        {
-          "hour": 6,
-          "temperature": 2.6,
-          "weatherCode": 0,
-          "windSpeed": 2.7
-        },
-        {
-          "hour": 7,
-          "temperature": 2.7,
-          "weatherCode": 0,
-          "windSpeed": 3.1
-        },
-        {
-          "hour": 8,
-          "temperature": 2.1,
-          "weatherCode": 0,
-          "windSpeed": 3
-        },
-        {
-          "hour": 9,
-          "temperature": 1.6,
-          "weatherCode": 0,
-          "windSpeed": 4.4
-        },
-        {
-          "hour": 10,
-          "temperature": 2.8,
-          "weatherCode": 0,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 11,
-          "temperature": 3.6,
-          "weatherCode": 0,
-          "windSpeed": 4.6
-        },
-        {
-          "hour": 12,
-          "temperature": 3.3,
-          "weatherCode": 0,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 13,
-          "temperature": 2.8,
-          "weatherCode": 0,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 14,
-          "temperature": 3.5,
-          "weatherCode": 0,
-          "windSpeed": 1.9
-        },
-        {
-          "hour": 15,
-          "temperature": 3.6,
-          "weatherCode": 0,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 16,
-          "temperature": 3,
-          "weatherCode": 0,
-          "windSpeed": 1.1
-        },
-        {
-          "hour": 17,
-          "temperature": 3.1,
-          "weatherCode": 1,
-          "windSpeed": 1.4
-        },
-        {
-          "hour": 18,
-          "temperature": 1.6,
-          "weatherCode": 1,
-          "windSpeed": 4
-        },
-        {
-          "hour": 19,
-          "temperature": 2.2,
-          "weatherCode": 1,
-          "windSpeed": 2.8
-        },
-        {
-          "hour": 20,
-          "temperature": 2.1,
-          "weatherCode": 0,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 21,
-          "temperature": 2.1,
-          "weatherCode": 1,
-          "windSpeed": 2.7
-        },
-        {
-          "hour": 22,
-          "temperature": 2.5,
-          "weatherCode": 2,
-          "windSpeed": 2.8
-        },
-        {
-          "hour": 23,
-          "temperature": 2.3,
-          "weatherCode": 2,
-          "windSpeed": 3.5
-        }
-      ]
-    },
-    {
-      "name": "Davos",
-      "lat": 46.8043,
-      "lon": 9.8372,
-      "alt": 1565,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": 0.8,
-          "weatherCode": 0,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 1,
-          "temperature": 1,
-          "weatherCode": 0,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 2,
           "temperature": 0.9,
-          "weatherCode": 0,
-          "windSpeed": 4.8
-        },
-        {
-          "hour": 3,
-          "temperature": 0.6,
-          "weatherCode": 0,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 4,
-          "temperature": 0.8,
-          "weatherCode": 0,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 5,
-          "temperature": 1.3,
-          "weatherCode": 0,
-          "windSpeed": 4.9
-        },
-        {
-          "hour": 6,
-          "temperature": 1.3,
-          "weatherCode": 0,
-          "windSpeed": 5.7
-        },
-        {
-          "hour": 7,
-          "temperature": 1.3,
-          "weatherCode": 0,
-          "windSpeed": 5.5
-        },
-        {
-          "hour": 8,
-          "temperature": 1.4,
-          "weatherCode": 0,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 9,
-          "temperature": 1.5,
-          "weatherCode": 0,
-          "windSpeed": 4.6
-        },
-        {
-          "hour": 10,
-          "temperature": 3.5,
-          "weatherCode": 0,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 11,
-          "temperature": 4.5,
-          "weatherCode": 0,
-          "windSpeed": 1.9
-        },
-        {
-          "hour": 12,
-          "temperature": 4.3,
-          "weatherCode": 0,
-          "windSpeed": 3.6
+          "weatherCode": 3,
+          "windSpeed": 6.1
         },
         {
           "hour": 13,
-          "temperature": 4.6,
-          "weatherCode": 0,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 14,
-          "temperature": 5.3,
-          "weatherCode": 0,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 15,
-          "temperature": 4.9,
-          "weatherCode": 0,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 16,
-          "temperature": 4.1,
-          "weatherCode": 0,
-          "windSpeed": 2.5
-        },
-        {
-          "hour": 17,
-          "temperature": 3.6,
-          "weatherCode": 1,
-          "windSpeed": 1.1
-        },
-        {
-          "hour": 18,
-          "temperature": 4,
-          "weatherCode": 2,
-          "windSpeed": 3.8
-        },
-        {
-          "hour": 19,
-          "temperature": 3.3,
-          "weatherCode": 2,
-          "windSpeed": 5.2
-        },
-        {
-          "hour": 20,
-          "temperature": 2.5,
-          "weatherCode": 2,
-          "windSpeed": 5.3
-        },
-        {
-          "hour": 21,
-          "temperature": 1.8,
-          "weatherCode": 1,
-          "windSpeed": 3.7
-        },
-        {
-          "hour": 22,
           "temperature": 1.4,
-          "weatherCode": 1,
-          "windSpeed": 3.8
-        },
-        {
-          "hour": 23,
-          "temperature": 1.1,
-          "weatherCode": 0,
-          "windSpeed": 4.3
-        }
-      ]
-    },
-    {
-      "name": "Bottmingen",
-      "lat": 47.5234,
-      "lon": 7.5721,
-      "alt": 293,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": -0.2,
-          "weatherCode": 3,
-          "windSpeed": 6.4
-        },
-        {
-          "hour": 1,
-          "temperature": -0.3,
-          "weatherCode": 3,
-          "windSpeed": 5.9
-        },
-        {
-          "hour": 2,
-          "temperature": -0.2,
-          "weatherCode": 3,
-          "windSpeed": 5.7
-        },
-        {
-          "hour": 3,
-          "temperature": -0.4,
-          "weatherCode": 3,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 4,
-          "temperature": -0.4,
-          "weatherCode": 3,
-          "windSpeed": 6
-        },
-        {
-          "hour": 5,
-          "temperature": -0.5,
-          "weatherCode": 3,
-          "windSpeed": 6.4
-        },
-        {
-          "hour": 6,
-          "temperature": -0.7,
           "weatherCode": 2,
           "windSpeed": 6.7
         },
         {
-          "hour": 7,
-          "temperature": -0.8,
+          "hour": 14,
+          "temperature": 2,
           "weatherCode": 2,
-          "windSpeed": 4.7
+          "windSpeed": 7.5
         },
         {
-          "hour": 8,
-          "temperature": -0.8,
+          "hour": 15,
+          "temperature": 2,
           "weatherCode": 2,
-          "windSpeed": 6
+          "windSpeed": 8.3
         },
         {
-          "hour": 9,
-          "temperature": -0.7,
+          "hour": 16,
+          "temperature": 0.8,
           "weatherCode": 2,
-          "windSpeed": 6.3
+          "windSpeed": 7.7
         },
         {
-          "hour": 10,
-          "temperature": -0.4,
-          "weatherCode": 3,
-          "windSpeed": 7.6
-        },
-        {
-          "hour": 11,
+          "hour": 17,
           "temperature": 0,
-          "weatherCode": 3,
-          "windSpeed": 7.3
-        },
-        {
-          "hour": 12,
-          "temperature": 0.6,
-          "weatherCode": 3,
-          "windSpeed": 6.4
-        },
-        {
-          "hour": 13,
-          "temperature": 1.5,
           "weatherCode": 2,
-          "windSpeed": 7.6
-        },
-        {
-          "hour": 14,
-          "temperature": 1.8,
-          "weatherCode": 2,
-          "windSpeed": 8
-        },
-        {
-          "hour": 15,
-          "temperature": 1.9,
-          "weatherCode": 2,
-          "windSpeed": 6.8
-        },
-        {
-          "hour": 16,
-          "temperature": 1.7,
-          "weatherCode": 2,
-          "windSpeed": 7.7
-        },
-        {
-          "hour": 17,
-          "temperature": 0.9,
-          "weatherCode": 2,
-          "windSpeed": 6.1
+          "windSpeed": 5.9
         },
         {
           "hour": 18,
-          "temperature": 0.3,
-          "weatherCode": 1,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 19,
-          "temperature": -0.1,
-          "weatherCode": 1,
-          "windSpeed": 4.6
-        },
-        {
-          "hour": 20,
-          "temperature": -0.3,
+          "temperature": -0.4,
           "weatherCode": 2,
-          "windSpeed": 4.2
-        },
-        {
-          "hour": 21,
-          "temperature": -0.5,
-          "weatherCode": 1,
-          "windSpeed": 3.4
-        },
-        {
-          "hour": 22,
-          "temperature": -0.7,
-          "weatherCode": 0,
-          "windSpeed": 2.5
-        },
-        {
-          "hour": 23,
-          "temperature": -0.8,
-          "weatherCode": 1,
-          "windSpeed": 2.5
-        }
-      ]
-    },
-    {
-      "name": "Häggenschwil",
-      "lat": 47.4946,
-      "lon": 9.3449,
-      "alt": 573,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": -2,
-          "weatherCode": 77,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 1,
-          "temperature": -2.1,
-          "weatherCode": 77,
-          "windSpeed": 4
-        },
-        {
-          "hour": 2,
-          "temperature": -2.1,
-          "weatherCode": 77,
-          "windSpeed": 3.3
-        },
-        {
-          "hour": 3,
-          "temperature": -2,
-          "weatherCode": 77,
-          "windSpeed": 3.3
-        },
-        {
-          "hour": 4,
-          "temperature": -2.2,
-          "weatherCode": 77,
-          "windSpeed": 2.9
-        },
-        {
-          "hour": 5,
-          "temperature": -2.2,
-          "weatherCode": 77,
-          "windSpeed": 3.8
-        },
-        {
-          "hour": 6,
-          "temperature": -2.2,
-          "weatherCode": 45,
-          "windSpeed": 2.9
-        },
-        {
-          "hour": 7,
-          "temperature": -1.9,
-          "weatherCode": 77,
-          "windSpeed": 3.7
-        },
-        {
-          "hour": 8,
-          "temperature": -1.9,
-          "weatherCode": 77,
-          "windSpeed": 4.2
-        },
-        {
-          "hour": 9,
-          "temperature": -1.8,
-          "weatherCode": 77,
-          "windSpeed": 7.4
-        },
-        {
-          "hour": 10,
-          "temperature": -1.9,
-          "weatherCode": 77,
-          "windSpeed": 8.2
-        },
-        {
-          "hour": 11,
-          "temperature": -2,
-          "weatherCode": 77,
-          "windSpeed": 7.7
-        },
-        {
-          "hour": 12,
-          "temperature": -1.9,
-          "weatherCode": 77,
-          "windSpeed": 6
-        },
-        {
-          "hour": 13,
-          "temperature": -1.5,
-          "weatherCode": 77,
-          "windSpeed": 4.1
-        },
-        {
-          "hour": 14,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 5.2
-        },
-        {
-          "hour": 15,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 4.3
-        },
-        {
-          "hour": 16,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 4.1
-        },
-        {
-          "hour": 17,
-          "temperature": -1.6,
-          "weatherCode": 3,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 18,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 1.5
-        },
-        {
-          "hour": 19,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 1.3
-        },
-        {
-          "hour": 20,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 1.8
-        },
-        {
-          "hour": 21,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 0.8
-        },
-        {
-          "hour": 22,
-          "temperature": -1.2,
-          "weatherCode": 3,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 23,
-          "temperature": -1.3,
-          "weatherCode": 3,
-          "windSpeed": 7.3
-        }
-      ]
-    },
-    {
-      "name": "Bertschikon",
-      "lat": 47.3202,
-      "lon": 8.7577,
-      "alt": 505,
-      "hourly": [
-        {
-          "hour": 0,
-          "temperature": -1.2,
-          "weatherCode": 77,
-          "windSpeed": 5.5
-        },
-        {
-          "hour": 1,
-          "temperature": -1.3,
-          "weatherCode": 77,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 2,
-          "temperature": -1.3,
-          "weatherCode": 77,
-          "windSpeed": 3.4
-        },
-        {
-          "hour": 3,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 5.2
-        },
-        {
-          "hour": 4,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 3.7
-        },
-        {
-          "hour": 5,
-          "temperature": -1.4,
-          "weatherCode": 3,
-          "windSpeed": 3.7
-        },
-        {
-          "hour": 6,
-          "temperature": -1.4,
-          "weatherCode": 3,
           "windSpeed": 4.9
         },
         {
-          "hour": 7,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 3.9
-        },
-        {
-          "hour": 8,
-          "temperature": -1.5,
-          "weatherCode": 3,
-          "windSpeed": 5.3
-        },
-        {
-          "hour": 9,
-          "temperature": -1.3,
-          "weatherCode": 77,
-          "windSpeed": 5.5
-        },
-        {
-          "hour": 10,
-          "temperature": -1.2,
-          "weatherCode": 77,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 11,
-          "temperature": -1,
-          "weatherCode": 77,
-          "windSpeed": 5.4
-        },
-        {
-          "hour": 12,
-          "temperature": -0.6,
-          "weatherCode": 77,
-          "windSpeed": 4
-        },
-        {
-          "hour": 13,
-          "temperature": -0.5,
-          "weatherCode": 77,
-          "windSpeed": 4.7
-        },
-        {
-          "hour": 14,
-          "temperature": 0,
-          "weatherCode": 3,
-          "windSpeed": 6.2
-        },
-        {
-          "hour": 15,
-          "temperature": 0.1,
-          "weatherCode": 3,
-          "windSpeed": 6
-        },
-        {
-          "hour": 16,
-          "temperature": 0,
-          "weatherCode": 3,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 17,
-          "temperature": -0.3,
-          "weatherCode": 3,
-          "windSpeed": 5.4
-        },
-        {
-          "hour": 18,
-          "temperature": -0.5,
-          "weatherCode": 3,
-          "windSpeed": 4.4
-        },
-        {
           "hour": 19,
-          "temperature": -0.5,
-          "weatherCode": 3,
-          "windSpeed": 6.1
+          "temperature": -0.6,
+          "weatherCode": 2,
+          "windSpeed": 2.8
         },
         {
           "hour": 20,
           "temperature": -0.6,
-          "weatherCode": 3,
-          "windSpeed": 6.6
+          "weatherCode": 2,
+          "windSpeed": 1.6
         },
         {
           "hour": 21,
-          "temperature": -0.7,
-          "weatherCode": 3,
-          "windSpeed": 5.5
+          "temperature": -0.9,
+          "weatherCode": 2,
+          "windSpeed": 2.2
         },
         {
           "hour": 22,
-          "temperature": -0.9,
-          "weatherCode": 3,
-          "windSpeed": 5.7
+          "temperature": -1.1,
+          "weatherCode": 2,
+          "windSpeed": 4.2
         },
         {
           "hour": 23,
-          "temperature": -0.8,
+          "temperature": -1,
           "weatherCode": 3,
-          "windSpeed": 5.7
+          "windSpeed": 2.8
         }
       ]
     },
     {
-      "name": "Dallenwil",
-      "lat": 46.9242,
-      "lon": 8.3879,
-      "alt": 566,
+      "name": "Les Bois",
+      "lat": 47.1771,
+      "lon": 6.905,
+      "alt": 1037,
       "hourly": [
         {
           "hour": 0,
-          "temperature": -1.2,
-          "weatherCode": 57,
-          "windSpeed": 1.3
+          "temperature": -2.6,
+          "weatherCode": 1,
+          "windSpeed": 6.9
         },
         {
           "hour": 1,
-          "temperature": -1.8,
-          "weatherCode": 77,
-          "windSpeed": 2.3
+          "temperature": -2.5,
+          "weatherCode": 0,
+          "windSpeed": 7.5
         },
         {
           "hour": 2,
-          "temperature": -1.4,
-          "weatherCode": 56,
-          "windSpeed": 0.8
+          "temperature": -2.7,
+          "weatherCode": 0,
+          "windSpeed": 7.7
         },
         {
           "hour": 3,
-          "temperature": -1.2,
-          "weatherCode": 45,
-          "windSpeed": 2.5
+          "temperature": -2.7,
+          "weatherCode": 0,
+          "windSpeed": 7.6
         },
         {
           "hour": 4,
-          "temperature": -1.8,
-          "weatherCode": 45,
-          "windSpeed": 2.7
+          "temperature": -2.7,
+          "weatherCode": 0,
+          "windSpeed": 7.9
         },
         {
           "hour": 5,
-          "temperature": -2.3,
-          "weatherCode": 77,
-          "windSpeed": 1.8
+          "temperature": -2.6,
+          "weatherCode": 0,
+          "windSpeed": 7.6
         },
         {
           "hour": 6,
-          "temperature": -2,
-          "weatherCode": 77,
-          "windSpeed": 2.3
+          "temperature": -2.9,
+          "weatherCode": 0,
+          "windSpeed": 8
         },
         {
           "hour": 7,
-          "temperature": -2.1,
-          "weatherCode": 77,
-          "windSpeed": 1.8
+          "temperature": -3,
+          "weatherCode": 0,
+          "windSpeed": 8.2
         },
         {
           "hour": 8,
-          "temperature": -2.1,
+          "temperature": -2.8,
+          "weatherCode": 1,
+          "windSpeed": 7.3
+        },
+        {
+          "hour": 9,
+          "temperature": -2.4,
+          "weatherCode": 1,
+          "windSpeed": 7.2
+        },
+        {
+          "hour": 10,
+          "temperature": -0.7,
+          "weatherCode": 0,
+          "windSpeed": 5.5
+        },
+        {
+          "hour": 11,
+          "temperature": 1.6,
+          "weatherCode": 1,
+          "windSpeed": 4.1
+        },
+        {
+          "hour": 12,
+          "temperature": 3.8,
+          "weatherCode": 1,
+          "windSpeed": 4
+        },
+        {
+          "hour": 13,
+          "temperature": 4.3,
+          "weatherCode": 2,
+          "windSpeed": 6.2
+        },
+        {
+          "hour": 14,
+          "temperature": 3.6,
+          "weatherCode": 3,
+          "windSpeed": 7.6
+        },
+        {
+          "hour": 15,
+          "temperature": 2.5,
+          "weatherCode": 3,
+          "windSpeed": 7.1
+        },
+        {
+          "hour": 16,
+          "temperature": 1.6,
+          "weatherCode": 3,
+          "windSpeed": 4.8
+        },
+        {
+          "hour": 17,
+          "temperature": 1.1,
+          "weatherCode": 2,
+          "windSpeed": 5
+        },
+        {
+          "hour": 18,
+          "temperature": 0.5,
+          "weatherCode": 3,
+          "windSpeed": 4.8
+        },
+        {
+          "hour": 19,
+          "temperature": 0.1,
+          "weatherCode": 0,
+          "windSpeed": 6
+        },
+        {
+          "hour": 20,
+          "temperature": -0.2,
+          "weatherCode": 0,
+          "windSpeed": 8.1
+        },
+        {
+          "hour": 21,
+          "temperature": 0.3,
+          "weatherCode": 0,
+          "windSpeed": 7.7
+        },
+        {
+          "hour": 22,
+          "temperature": 0,
+          "weatherCode": 0,
+          "windSpeed": 5.4
+        },
+        {
+          "hour": 23,
+          "temperature": 0,
+          "weatherCode": 0,
+          "windSpeed": 3.5
+        }
+      ]
+    },
+    {
+      "name": "Muolen",
+      "lat": 47.521,
+      "lon": 9.3248,
+      "alt": 493,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": -1.9,
           "weatherCode": 77,
-          "windSpeed": 0.8
+          "windSpeed": 5.9
+        },
+        {
+          "hour": 1,
+          "temperature": -1.9,
+          "weatherCode": 77,
+          "windSpeed": 6.4
+        },
+        {
+          "hour": 2,
+          "temperature": -2,
+          "weatherCode": 3,
+          "windSpeed": 6
+        },
+        {
+          "hour": 3,
+          "temperature": -2.1,
+          "weatherCode": 3,
+          "windSpeed": 6
+        },
+        {
+          "hour": 4,
+          "temperature": -2.1,
+          "weatherCode": 3,
+          "windSpeed": 2.3
+        },
+        {
+          "hour": 5,
+          "temperature": -1.9,
+          "weatherCode": 77,
+          "windSpeed": 4.1
+        },
+        {
+          "hour": 6,
+          "temperature": -1.9,
+          "weatherCode": 3,
+          "windSpeed": 3.3
+        },
+        {
+          "hour": 7,
+          "temperature": -2,
+          "weatherCode": 3,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 8,
+          "temperature": -1.7,
+          "weatherCode": 77,
+          "windSpeed": 5.6
         },
         {
           "hour": 9,
           "temperature": -1.7,
           "weatherCode": 77,
-          "windSpeed": 2.6
+          "windSpeed": 6.4
         },
         {
           "hour": 10,
           "temperature": -1.5,
-          "weatherCode": 56,
-          "windSpeed": 2.6
+          "weatherCode": 77,
+          "windSpeed": 6.3
         },
         {
           "hour": 11,
-          "temperature": -1.1,
-          "weatherCode": 56,
-          "windSpeed": 2.5
+          "temperature": -1.4,
+          "weatherCode": 77,
+          "windSpeed": 5
         },
         {
           "hour": 12,
-          "temperature": -0.6,
-          "weatherCode": 57,
-          "windSpeed": 2.4
+          "temperature": -1.3,
+          "weatherCode": 77,
+          "windSpeed": 4.3
         },
         {
           "hour": 13,
-          "temperature": 0.3,
-          "weatherCode": 51,
-          "windSpeed": 3.8
-        },
-        {
-          "hour": 14,
-          "temperature": 0.5,
-          "weatherCode": 45,
-          "windSpeed": 5.2
-        },
-        {
-          "hour": 15,
-          "temperature": 0,
-          "weatherCode": 45,
+          "temperature": -1.1,
+          "weatherCode": 77,
           "windSpeed": 1.9
         },
         {
+          "hour": 14,
+          "temperature": -0.9,
+          "weatherCode": 3,
+          "windSpeed": 4.4
+        },
+        {
+          "hour": 15,
+          "temperature": -0.8,
+          "weatherCode": 3,
+          "windSpeed": 4.7
+        },
+        {
           "hour": 16,
-          "temperature": -0.4,
-          "weatherCode": 45,
-          "windSpeed": 2.8
+          "temperature": -0.8,
+          "weatherCode": 3,
+          "windSpeed": 4
         },
         {
           "hour": 17,
-          "temperature": -1,
-          "weatherCode": 45,
-          "windSpeed": 3.4
+          "temperature": -0.9,
+          "weatherCode": 3,
+          "windSpeed": 1.1
         },
         {
           "hour": 18,
-          "temperature": -0.1,
-          "weatherCode": 45,
-          "windSpeed": 0.7
+          "temperature": -1,
+          "weatherCode": 3,
+          "windSpeed": 0.8
         },
         {
           "hour": 19,
-          "temperature": -0.6,
-          "weatherCode": 45,
-          "windSpeed": 1.4
+          "temperature": -1,
+          "weatherCode": 3,
+          "windSpeed": 3.2
         },
         {
           "hour": 20,
-          "temperature": -1,
-          "weatherCode": 45,
-          "windSpeed": 1.6
+          "temperature": -1.1,
+          "weatherCode": 3,
+          "windSpeed": 3.2
         },
         {
           "hour": 21,
           "temperature": -1.3,
-          "weatherCode": 56,
-          "windSpeed": 2.8
+          "weatherCode": 3,
+          "windSpeed": 3.1
         },
         {
           "hour": 22,
           "temperature": -1.3,
-          "weatherCode": 56,
-          "windSpeed": 2.6
+          "weatherCode": 3,
+          "windSpeed": 3.1
         },
         {
           "hour": 23,
-          "temperature": -1.5,
-          "weatherCode": 56,
-          "windSpeed": 1.1
+          "temperature": -1.4,
+          "weatherCode": 3,
+          "windSpeed": 4.7
         }
       ]
     },
     {
-      "name": "Bière",
-      "lat": 46.5376,
-      "lon": 6.3336,
-      "alt": 705,
+      "name": "Falera",
+      "lat": 46.8013,
+      "lon": 9.2309,
+      "alt": 1221,
       "hourly": [
         {
           "hour": 0,
-          "temperature": -0.6,
-          "weatherCode": 45,
-          "windSpeed": 1.8
+          "temperature": -1.1,
+          "weatherCode": 2,
+          "windSpeed": 0.8
         },
         {
           "hour": 1,
-          "temperature": -0.9,
-          "weatherCode": 45,
-          "windSpeed": 2.4
+          "temperature": -0.8,
+          "weatherCode": 1,
+          "windSpeed": 1.6
         },
         {
           "hour": 2,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 3.9
+          "temperature": -1.1,
+          "weatherCode": 1,
+          "windSpeed": 1.5
         },
         {
           "hour": 3,
-          "temperature": -1,
-          "weatherCode": 45,
-          "windSpeed": 2.7
+          "temperature": -1.5,
+          "weatherCode": 1,
+          "windSpeed": 0.8
         },
         {
           "hour": 4,
-          "temperature": -1.4,
-          "weatherCode": 45,
-          "windSpeed": 2.7
+          "temperature": -0.9,
+          "weatherCode": 1,
+          "windSpeed": 1.5
         },
         {
           "hour": 5,
-          "temperature": -1.6,
-          "weatherCode": 45,
-          "windSpeed": 3.1
+          "temperature": -0.6,
+          "weatherCode": 1,
+          "windSpeed": 1.8
         },
         {
           "hour": 6,
-          "temperature": -1.4,
-          "weatherCode": 45,
-          "windSpeed": 3.4
+          "temperature": -0.6,
+          "weatherCode": 1,
+          "windSpeed": 1.6
         },
         {
           "hour": 7,
-          "temperature": -1.1,
-          "weatherCode": 45,
-          "windSpeed": 4.3
+          "temperature": -0.7,
+          "weatherCode": 1,
+          "windSpeed": 2.6
         },
         {
           "hour": 8,
-          "temperature": -1.2,
-          "weatherCode": 2,
-          "windSpeed": 4.3
+          "temperature": -1.1,
+          "weatherCode": 0,
+          "windSpeed": 2.1
         },
         {
           "hour": 9,
-          "temperature": -1.1,
-          "weatherCode": 45,
-          "windSpeed": 4.7
+          "temperature": -1.4,
+          "weatherCode": 0,
+          "windSpeed": 1.8
         },
         {
           "hour": 10,
-          "temperature": -0.8,
-          "weatherCode": 45,
-          "windSpeed": 3.3
+          "temperature": -0.3,
+          "weatherCode": 1,
+          "windSpeed": 0.7
         },
         {
           "hour": 11,
-          "temperature": -0.1,
-          "weatherCode": 45,
-          "windSpeed": 4.9
-        },
-        {
-          "hour": 12,
-          "temperature": 0.7,
-          "weatherCode": 45,
-          "windSpeed": 6.2
-        },
-        {
-          "hour": 13,
-          "temperature": 0.9,
-          "weatherCode": 45,
-          "windSpeed": 5.8
-        },
-        {
-          "hour": 14,
-          "temperature": 0.8,
-          "weatherCode": 45,
-          "windSpeed": 3.6
-        },
-        {
-          "hour": 15,
-          "temperature": 0.7,
-          "weatherCode": 45,
-          "windSpeed": 2.2
-        },
-        {
-          "hour": 16,
-          "temperature": 0.3,
-          "weatherCode": 45,
-          "windSpeed": 2.5
-        },
-        {
-          "hour": 17,
-          "temperature": -0.6,
-          "weatherCode": 45,
-          "windSpeed": 2.9
-        },
-        {
-          "hour": 18,
-          "temperature": -1,
+          "temperature": 0,
           "weatherCode": 1,
           "windSpeed": 3.3
         },
         {
-          "hour": 19,
-          "temperature": -1.4,
+          "hour": 12,
+          "temperature": 1.2,
+          "weatherCode": 0,
+          "windSpeed": 1.6
+        },
+        {
+          "hour": 13,
+          "temperature": 1.6,
+          "weatherCode": 0,
+          "windSpeed": 1.3
+        },
+        {
+          "hour": 14,
+          "temperature": 1.6,
+          "weatherCode": 0,
+          "windSpeed": 0.8
+        },
+        {
+          "hour": 15,
+          "temperature": 1.3,
           "weatherCode": 1,
-          "windSpeed": 2.9
+          "windSpeed": 0.8
+        },
+        {
+          "hour": 16,
+          "temperature": 1.1,
+          "weatherCode": 2,
+          "windSpeed": 1.4
+        },
+        {
+          "hour": 17,
+          "temperature": 0.6,
+          "weatherCode": 0,
+          "windSpeed": 0.7
+        },
+        {
+          "hour": 18,
+          "temperature": 0.3,
+          "weatherCode": 0,
+          "windSpeed": 0
+        },
+        {
+          "hour": 19,
+          "temperature": 0.1,
+          "weatherCode": 0,
+          "windSpeed": 1.1
         },
         {
           "hour": 20,
-          "temperature": -1.4,
-          "weatherCode": 2,
-          "windSpeed": 4.4
+          "temperature": -0.6,
+          "weatherCode": 0,
+          "windSpeed": 3.4
         },
         {
           "hour": 21,
-          "temperature": -1.5,
-          "weatherCode": 2,
-          "windSpeed": 3.2
+          "temperature": -0.1,
+          "weatherCode": 0,
+          "windSpeed": 1.8
         },
         {
           "hour": 22,
-          "temperature": -1.4,
+          "temperature": 0.1,
+          "weatherCode": 0,
+          "windSpeed": 2.1
+        },
+        {
+          "hour": 23,
+          "temperature": -0.7,
+          "weatherCode": 0,
+          "windSpeed": 2.9
+        }
+      ]
+    },
+    {
+      "name": "Riva San Vitale",
+      "lat": 45.9012,
+      "lon": 8.9717,
+      "alt": 276,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": 6.8,
           "weatherCode": 2,
+          "windSpeed": 5.4
+        },
+        {
+          "hour": 1,
+          "temperature": 6.6,
+          "weatherCode": 1,
+          "windSpeed": 5.1
+        },
+        {
+          "hour": 2,
+          "temperature": 6.5,
+          "weatherCode": 0,
+          "windSpeed": 4
+        },
+        {
+          "hour": 3,
+          "temperature": 5.9,
+          "weatherCode": 0,
+          "windSpeed": 5.1
+        },
+        {
+          "hour": 4,
+          "temperature": 5.6,
+          "weatherCode": 0,
+          "windSpeed": 4
+        },
+        {
+          "hour": 5,
+          "temperature": 5.5,
+          "weatherCode": 0,
+          "windSpeed": 1.3
+        },
+        {
+          "hour": 6,
+          "temperature": 4.4,
+          "weatherCode": 0,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 7,
+          "temperature": 3.8,
+          "weatherCode": 0,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 8,
+          "temperature": 3.2,
+          "weatherCode": 0,
+          "windSpeed": 3.1
+        },
+        {
+          "hour": 9,
+          "temperature": 4.3,
+          "weatherCode": 0,
+          "windSpeed": 2.1
+        },
+        {
+          "hour": 10,
+          "temperature": 5.7,
+          "weatherCode": 0,
+          "windSpeed": 1.1
+        },
+        {
+          "hour": 11,
+          "temperature": 7.1,
+          "weatherCode": 0,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 12,
+          "temperature": 8.1,
+          "weatherCode": 0,
+          "windSpeed": 2.1
+        },
+        {
+          "hour": 13,
+          "temperature": 8.9,
+          "weatherCode": 0,
+          "windSpeed": 1.9
+        },
+        {
+          "hour": 14,
+          "temperature": 9.2,
+          "weatherCode": 0,
+          "windSpeed": 2.4
+        },
+        {
+          "hour": 15,
+          "temperature": 8.4,
+          "weatherCode": 0,
+          "windSpeed": 3.5
+        },
+        {
+          "hour": 16,
+          "temperature": 7.2,
+          "weatherCode": 1,
+          "windSpeed": 4.4
+        },
+        {
+          "hour": 17,
+          "temperature": 5.9,
+          "weatherCode": 2,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 18,
+          "temperature": 6.2,
+          "weatherCode": 0,
+          "windSpeed": 1.9
+        },
+        {
+          "hour": 19,
+          "temperature": 5.6,
+          "weatherCode": 0,
+          "windSpeed": 2.5
+        },
+        {
+          "hour": 20,
+          "temperature": 5.6,
+          "weatherCode": 0,
+          "windSpeed": 1.1
+        },
+        {
+          "hour": 21,
+          "temperature": 6.4,
+          "weatherCode": 0,
+          "windSpeed": 3.7
+        },
+        {
+          "hour": 22,
+          "temperature": 6.9,
+          "weatherCode": 0,
           "windSpeed": 4.3
         },
         {
           "hour": 23,
-          "temperature": -1.5,
+          "temperature": 6.6,
+          "weatherCode": 0,
+          "windSpeed": 5.1
+        }
+      ]
+    },
+    {
+      "name": "Lenk",
+      "lat": 46.4583,
+      "lon": 7.443,
+      "alt": 1066,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": 2.7,
+          "weatherCode": 1,
+          "windSpeed": 4.1
+        },
+        {
+          "hour": 1,
+          "temperature": 2.6,
+          "weatherCode": 0,
+          "windSpeed": 3.7
+        },
+        {
+          "hour": 2,
+          "temperature": 2.9,
+          "weatherCode": 1,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 3,
+          "temperature": 1.9,
+          "weatherCode": 0,
+          "windSpeed": 2.4
+        },
+        {
+          "hour": 4,
+          "temperature": 1.7,
+          "weatherCode": 0,
+          "windSpeed": 2.7
+        },
+        {
+          "hour": 5,
+          "temperature": 1.6,
+          "weatherCode": 0,
+          "windSpeed": 2.4
+        },
+        {
+          "hour": 6,
+          "temperature": 0.9,
+          "weatherCode": 0,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 7,
+          "temperature": 0.6,
+          "weatherCode": 1,
+          "windSpeed": 2.7
+        },
+        {
+          "hour": 8,
+          "temperature": 1.3,
+          "weatherCode": 0,
+          "windSpeed": 1.5
+        },
+        {
+          "hour": 9,
+          "temperature": 1.8,
+          "weatherCode": 0,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 10,
+          "temperature": 2.7,
+          "weatherCode": 1,
+          "windSpeed": 2.6
+        },
+        {
+          "hour": 11,
+          "temperature": 4.5,
           "weatherCode": 2,
+          "windSpeed": 4.4
+        },
+        {
+          "hour": 12,
+          "temperature": 6.7,
+          "weatherCode": 1,
+          "windSpeed": 5.5
+        },
+        {
+          "hour": 13,
+          "temperature": 7.4,
+          "weatherCode": 2,
+          "windSpeed": 5.3
+        },
+        {
+          "hour": 14,
+          "temperature": 7.8,
+          "weatherCode": 1,
+          "windSpeed": 5
+        },
+        {
+          "hour": 15,
+          "temperature": 7.7,
+          "weatherCode": 3,
+          "windSpeed": 4.6
+        },
+        {
+          "hour": 16,
+          "temperature": 6.2,
+          "weatherCode": 1,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 17,
+          "temperature": 5.7,
+          "weatherCode": 1,
+          "windSpeed": 2.1
+        },
+        {
+          "hour": 18,
+          "temperature": 4,
+          "weatherCode": 0,
+          "windSpeed": 3.1
+        },
+        {
+          "hour": 19,
+          "temperature": 3.6,
+          "weatherCode": 0,
+          "windSpeed": 3.8
+        },
+        {
+          "hour": 20,
+          "temperature": 3,
+          "weatherCode": 0,
+          "windSpeed": 4.5
+        },
+        {
+          "hour": 21,
+          "temperature": 2.7,
+          "weatherCode": 0,
+          "windSpeed": 4.2
+        },
+        {
+          "hour": 22,
+          "temperature": 2.4,
+          "weatherCode": 0,
+          "windSpeed": 4.1
+        },
+        {
+          "hour": 23,
+          "temperature": 2.9,
+          "weatherCode": 0,
+          "windSpeed": 3.8
+        }
+      ]
+    },
+    {
+      "name": "Montreux",
+      "lat": 46.433,
+      "lon": 6.9114,
+      "alt": 395,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": 2,
+          "weatherCode": 51,
+          "windSpeed": 5.8
+        },
+        {
+          "hour": 1,
+          "temperature": 2.1,
+          "weatherCode": 3,
+          "windSpeed": 5.8
+        },
+        {
+          "hour": 2,
+          "temperature": 1.8,
+          "weatherCode": 3,
+          "windSpeed": 4.7
+        },
+        {
+          "hour": 3,
+          "temperature": 1.6,
+          "weatherCode": 3,
+          "windSpeed": 5.2
+        },
+        {
+          "hour": 4,
+          "temperature": 1.4,
+          "weatherCode": 3,
+          "windSpeed": 4.7
+        },
+        {
+          "hour": 5,
+          "temperature": 1.8,
+          "weatherCode": 3,
+          "windSpeed": 5.5
+        },
+        {
+          "hour": 6,
+          "temperature": 2,
+          "weatherCode": 2,
+          "windSpeed": 5.6
+        },
+        {
+          "hour": 7,
+          "temperature": 1.9,
+          "weatherCode": 3,
+          "windSpeed": 5.5
+        },
+        {
+          "hour": 8,
+          "temperature": 1.8,
+          "weatherCode": 3,
+          "windSpeed": 6.6
+        },
+        {
+          "hour": 9,
+          "temperature": 1.6,
+          "weatherCode": 51,
+          "windSpeed": 6.6
+        },
+        {
+          "hour": 10,
+          "temperature": 1.7,
+          "weatherCode": 51,
+          "windSpeed": 6.3
+        },
+        {
+          "hour": 11,
+          "temperature": 2.1,
+          "weatherCode": 51,
+          "windSpeed": 7.2
+        },
+        {
+          "hour": 12,
+          "temperature": 2.3,
+          "weatherCode": 3,
+          "windSpeed": 6.1
+        },
+        {
+          "hour": 13,
+          "temperature": 2.5,
+          "weatherCode": 3,
+          "windSpeed": 4.9
+        },
+        {
+          "hour": 14,
+          "temperature": 3.1,
+          "weatherCode": 3,
+          "windSpeed": 3.9
+        },
+        {
+          "hour": 15,
+          "temperature": 3.2,
+          "weatherCode": 3,
+          "windSpeed": 3.2
+        },
+        {
+          "hour": 16,
+          "temperature": 3,
+          "weatherCode": 3,
+          "windSpeed": 2.3
+        },
+        {
+          "hour": 17,
+          "temperature": 2.6,
+          "weatherCode": 3,
+          "windSpeed": 2.3
+        },
+        {
+          "hour": 18,
+          "temperature": 1.9,
+          "weatherCode": 3,
+          "windSpeed": 2.4
+        },
+        {
+          "hour": 19,
+          "temperature": 1.6,
+          "weatherCode": 45,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 20,
+          "temperature": 1.5,
+          "weatherCode": 45,
+          "windSpeed": 1.1
+        },
+        {
+          "hour": 21,
+          "temperature": 1.4,
+          "weatherCode": 2,
+          "windSpeed": 2.7
+        },
+        {
+          "hour": 22,
+          "temperature": 1.3,
+          "weatherCode": 45,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 23,
+          "temperature": 1.1,
+          "weatherCode": 45,
+          "windSpeed": 3.7
+        }
+      ]
+    },
+    {
+      "name": "Zuoz",
+      "lat": 46.6021,
+      "lon": 9.9596,
+      "alt": 1725,
+      "hourly": [
+        {
+          "hour": 0,
+          "temperature": -5,
+          "weatherCode": 0,
+          "windSpeed": 2.7
+        },
+        {
+          "hour": 1,
+          "temperature": -4.8,
+          "weatherCode": 0,
+          "windSpeed": 2.6
+        },
+        {
+          "hour": 2,
+          "temperature": -4.6,
+          "weatherCode": 0,
           "windSpeed": 4
+        },
+        {
+          "hour": 3,
+          "temperature": -5,
+          "weatherCode": 0,
+          "windSpeed": 1.9
+        },
+        {
+          "hour": 4,
+          "temperature": -6,
+          "weatherCode": 0,
+          "windSpeed": 2.2
+        },
+        {
+          "hour": 5,
+          "temperature": -6,
+          "weatherCode": 0,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 6,
+          "temperature": -6,
+          "weatherCode": 0,
+          "windSpeed": 4
+        },
+        {
+          "hour": 7,
+          "temperature": -4.9,
+          "weatherCode": 0,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 8,
+          "temperature": -4.1,
+          "weatherCode": 0,
+          "windSpeed": 3.3
+        },
+        {
+          "hour": 9,
+          "temperature": -3.4,
+          "weatherCode": 0,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 10,
+          "temperature": -2.3,
+          "weatherCode": 0,
+          "windSpeed": 1.6
+        },
+        {
+          "hour": 11,
+          "temperature": -1.2,
+          "weatherCode": 0,
+          "windSpeed": 0.7
+        },
+        {
+          "hour": 12,
+          "temperature": -0.1,
+          "weatherCode": 0,
+          "windSpeed": 1.8
+        },
+        {
+          "hour": 13,
+          "temperature": 0.9,
+          "weatherCode": 0,
+          "windSpeed": 2.1
+        },
+        {
+          "hour": 14,
+          "temperature": 1.7,
+          "weatherCode": 0,
+          "windSpeed": 1.3
+        },
+        {
+          "hour": 15,
+          "temperature": 1.8,
+          "weatherCode": 0,
+          "windSpeed": 1.6
+        },
+        {
+          "hour": 16,
+          "temperature": 1.1,
+          "weatherCode": 1,
+          "windSpeed": 0.7
+        },
+        {
+          "hour": 17,
+          "temperature": 0.5,
+          "weatherCode": 0,
+          "windSpeed": 2.8
+        },
+        {
+          "hour": 18,
+          "temperature": -0.2,
+          "weatherCode": 0,
+          "windSpeed": 2.9
+        },
+        {
+          "hour": 19,
+          "temperature": -1,
+          "weatherCode": 0,
+          "windSpeed": 3.3
+        },
+        {
+          "hour": 20,
+          "temperature": -1.8,
+          "weatherCode": 1,
+          "windSpeed": 4.7
+        },
+        {
+          "hour": 21,
+          "temperature": -2,
+          "weatherCode": 0,
+          "windSpeed": 5.1
+        },
+        {
+          "hour": 22,
+          "temperature": -2.5,
+          "weatherCode": 0,
+          "windSpeed": 3.6
+        },
+        {
+          "hour": 23,
+          "temperature": -2.9,
+          "weatherCode": 0,
+          "windSpeed": 3.9
         }
       ]
     }
